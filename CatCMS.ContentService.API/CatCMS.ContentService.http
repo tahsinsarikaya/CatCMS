@@ -1,0 +1,6 @@
+@CatCMS.ContentService_HostAddress = http://localhost:5210
+
+GET {{CatCMS.ContentService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

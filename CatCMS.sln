@@ -1,0 +1,85 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.ContentService.Domain", "CatCMS.ContentService.Domain\CatCMS.ContentService.Domain.csproj", "{7379C298-379E-4743-86D6-582BD3C97CC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.ContentService.Application", "CatCMS.ContentService.Application\CatCMS.ContentService.Application.csproj", "{65AF9B37-11D7-4AAF-AC5C-3AD3D0F6ACAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.ContentService.Infrastructure", "CatCMS.ContentService.Infrastructure\CatCMS.ContentService.Infrastructure.csproj", "{CCC48242-5468-4894-AB40-45C6F3FADCA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.UserService.Application", "CatCMS.UserService.Application\CatCMS.UserService.Application.csproj", "{929AECB5-67B8-440E-BA50-19194C17B455}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.UserService.Domain", "CatCMS.UserService.Domain\CatCMS.UserService.Domain.csproj", "{FBE3E044-B66E-4AB3-9AC1-8A986C627131}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.UserService.Infrastructure", "CatCMS.UserService.Infrastructure\CatCMS.UserService.Infrastructure.csproj", "{B73F8608-58DE-4798-B2A4-CF71BB896671}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.UserService.Tests", "CatCMS.UserService.Tests\CatCMS.UserService.Tests.csproj", "{ABCEA442-4507-4AA9-8B2F-A2887CCF3EF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.ContentService.Tests", "CatCMS.ContentService.Tests\CatCMS.ContentService.Tests.csproj", "{DE236B9F-877E-4AF1-8759-A72ED0E8FDBF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{35561C9B-DF59-4609-95FD-897C2D6A5F7B}"
+	ProjectSection(SolutionItems) = preProject
+		.env = .env
+		.env.example = .env.example
+		.gitignore = .gitignore
+		docker-compose.yml = docker-compose.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.UserService.API", "CatCMS.UserService.API\CatCMS.UserService.API.csproj", "{EE6CC501-5F5F-40F5-BBC3-B845110718FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatCMS.ContentService.API", "CatCMS.ContentService.API\CatCMS.ContentService.API.csproj", "{D028CC6A-166A-4E13-A0C4-B760FDCE72B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7379C298-379E-4743-86D6-582BD3C97CC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7379C298-379E-4743-86D6-582BD3C97CC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7379C298-379E-4743-86D6-582BD3C97CC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7379C298-379E-4743-86D6-582BD3C97CC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65AF9B37-11D7-4AAF-AC5C-3AD3D0F6ACAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65AF9B37-11D7-4AAF-AC5C-3AD3D0F6ACAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65AF9B37-11D7-4AAF-AC5C-3AD3D0F6ACAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65AF9B37-11D7-4AAF-AC5C-3AD3D0F6ACAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCC48242-5468-4894-AB40-45C6F3FADCA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCC48242-5468-4894-AB40-45C6F3FADCA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCC48242-5468-4894-AB40-45C6F3FADCA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCC48242-5468-4894-AB40-45C6F3FADCA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{929AECB5-67B8-440E-BA50-19194C17B455}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{929AECB5-67B8-440E-BA50-19194C17B455}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{929AECB5-67B8-440E-BA50-19194C17B455}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{929AECB5-67B8-440E-BA50-19194C17B455}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBE3E044-B66E-4AB3-9AC1-8A986C627131}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBE3E044-B66E-4AB3-9AC1-8A986C627131}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBE3E044-B66E-4AB3-9AC1-8A986C627131}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBE3E044-B66E-4AB3-9AC1-8A986C627131}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B73F8608-58DE-4798-B2A4-CF71BB896671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B73F8608-58DE-4798-B2A4-CF71BB896671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B73F8608-58DE-4798-B2A4-CF71BB896671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B73F8608-58DE-4798-B2A4-CF71BB896671}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABCEA442-4507-4AA9-8B2F-A2887CCF3EF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABCEA442-4507-4AA9-8B2F-A2887CCF3EF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABCEA442-4507-4AA9-8B2F-A2887CCF3EF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABCEA442-4507-4AA9-8B2F-A2887CCF3EF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE236B9F-877E-4AF1-8759-A72ED0E8FDBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE236B9F-877E-4AF1-8759-A72ED0E8FDBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE236B9F-877E-4AF1-8759-A72ED0E8FDBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE236B9F-877E-4AF1-8759-A72ED0E8FDBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE6CC501-5F5F-40F5-BBC3-B845110718FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE6CC501-5F5F-40F5-BBC3-B845110718FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE6CC501-5F5F-40F5-BBC3-B845110718FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE6CC501-5F5F-40F5-BBC3-B845110718FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D028CC6A-166A-4E13-A0C4-B760FDCE72B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D028CC6A-166A-4E13-A0C4-B760FDCE72B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D028CC6A-166A-4E13-A0C4-B760FDCE72B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D028CC6A-166A-4E13-A0C4-B760FDCE72B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

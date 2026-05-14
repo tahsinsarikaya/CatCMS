@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: catcms-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - catcms-network
+
+  user-service:
+    build:
+      context: .
+      dockerfile: CatCMS.UserService.API/Dockerfile
+    container_name: catcms-user-service
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=users_db;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+    ports:
+      - "5001:8080"
+    depends_on:
+      - postgres
+    networks:
+      - catcms-network
+
+  content-service:
+    build:
+      context: .
+      dockerfile: CatCMS.ContentService.API/Dockerfile
+    container_name: catcms-content-service
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=contents_db;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+      - ServiceUrls__UserService=http://user-service:8080/
+    ports:
+      - "5002:8080"
+    depends_on:
+      - postgres
+      - user-service
+    networks:
+      - catcms-network
+
+volumes:
+  postgres_data:
+
+networks:
+  catcms-network:
+    driver: bridge
